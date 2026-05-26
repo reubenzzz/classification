@@ -1,0 +1,12 @@
+# Ignore raw massive datasets
+IMDB Dataset.csv
+
+# Ignore python compile caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore IDE configs & checkpoints
+.ipynb_checkpoints/
+.vscode/
+.idea/

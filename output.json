@@ -1,0 +1,31 @@
+{
+    "name": "ARJUN NAIR",
+    "email": "arjunnair.dev@gmail.com",
+    "phone": "+91 98765 43210",
+    "skills": [
+        "Python",
+        "Java",
+        "Javascript",
+        "C++",
+        "SQL",
+        "HTML5",
+        "CSS3",
+        "Flask",
+        "react.js",
+        "node.js",
+        "Natural Language Processing",
+        "Sentiment Analysis",
+        "scikit-learn",
+        "NLTK",
+        "Textblob",
+        "Pandas",
+        "Numpy",
+        "GIT",
+        "GITHUB",
+        "Docker"
+    ],
+    "education": [
+        "Highly motivated Computer Science student at MBCCET with a strong interest in Machine Learning, Natural Language Processing, and Software Engineering. Experienced in building end-to-end data science pipelines and web services.",
+        "Bachelor of Technology in Computer Science & Engineering"
+    ]
+}
